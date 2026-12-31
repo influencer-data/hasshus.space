@@ -1,0 +1,21 @@
+/* Hallmark tokens · hasshus.space */
+/* waive: 26b tokens only, no controls here */
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("../fonts/familjen-grotesk.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+:root {
+  --night: oklch(0.13 0.018 195);
+  --bone: oklch(0.95 0.018 90);
+  --bone-soft: oklch(0.83 0.02 110);
+  --lamp: oklch(0.84 0.135 78);
+  --lamp-bright: oklch(0.89 0.12 84);
+  --lamp-off: oklch(0.36 0.03 190);
+  --ink: oklch(0.19 0.03 60);
+  --font: "Familjen Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --container: 80rem;
+  --radius: 3px;
+}

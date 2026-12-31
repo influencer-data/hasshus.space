@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" class="no-gl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hasshus</title>
+<meta name="description" content="A small house, very far out. When both windows are lit, come in.">
+<meta name="theme-color" content="#050b0c">
+<link rel="canonical" href="https://hasshus.space/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hasshus.space/">
+<meta property="og:title" content="When both windows are lit, come in.">
+<meta property="og:description" content="A small house, very far out.">
+<meta property="og:image" content="https://hasshus.space/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.remove("no-gl")</script>
+<script src="js/scene.js" defer></script>
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header>
+  <p class="mark"><svg viewBox="0 0 26 12" aria-hidden="true"><rect class="on" width="10" height="12"/><rect class="off" x="16" width="10" height="12"/></svg>Hasshus</p>
+</header>
+<main>
+  <h1>When both windows are lit, come in.</h1>
+  <p class="lede">Hasshus is a small house, very far out, and we’re still unpacking.</p>
+  <div class="door">
+    <button type="button" id="knock">Knock</button>
+    <p class="reply" id="reply" role="status"></p>
+  </div>
+</main>
+<footer><p>Hus is Swedish for house.</p></footer>
+</body>
+</html>
